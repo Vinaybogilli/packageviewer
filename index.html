@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signin Tours & Packages</title>
+   <link rel="icon" type="image/jpg" href="linkimage.jpg">
+  <script src="https://cdn.tailwindcss.com"></script>
+ 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+ 
+
+ <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 font-sans">
+
+
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+  <div class="w-full px-3 md:px-8 py-3 flex items-center justify-between">
+    
+    
+    <a href="index.html" class="flex items-center">
+      <img src="RCMlogo.jpg" alt="Signin Logo" class="h-16 w-auto object-contain">
+    </a>
+
+  
+    <div class="hidden md:flex space-x-8 font-medium">
+      <a href="index.html" class="hover:text-[#007acc]">Home</a>
+      <a href="domestic.html" class="hover:text-[#007acc]">Domestic</a>
+      <a href="international.html" class="hover:text-[#007acc]">International</a>
+    </div>
+
+
+    <button id="menu-btn" class="md:hidden text-2xl focus:outline-none">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="hidden flex-col bg-white shadow-lg px-4 pb-4 md:hidden transition-all duration-300 ease-in-out">
+    <a href="index.html" class="block py-2 hover:text-[#007acc]">Home</a>
+    <a href="domestic.html" class="block py-2 hover:text-[#007acc]">Domestic</a>
+    <a href="international.html" class="block py-2 hover:text-[#007acc]">International</a>
+  </div>
+</nav>
+
+ 
+  <section class="relative w-full h-[85vh] overflow-hidden">
+    <div class="carousel h-full">
+      <img src="images/h1.jpg" alt="manasarovar" class="fade">
+      <img src="images/header1.jpg" alt="Dubai" class="fade">
+      <img src="images/header2.jpg" alt="Paris" class="fade">
+    </div>
+    <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center text-center px-6">
+      <h2 class="text-white text-3xl md:text-6xl font-bold mb-4">Latest & Upcoming Journeys</h2>
+      <p class="text-gray-200 text-base md:text-xl">Plan your next adventure with our trending destinations</p>
+      <div class="mt-6 space-x-2 md:space-x-4">
+        <a href="domestic.html" class="bg-[#007acc] text-white px-4 py-2 md:px-6 md:py-3 rounded-lg shadow hover:bg-blue-700">Domestic</a>
+        <a href="international.html" class="bg-[#f97316] text-white px-4 py-2 md:px-6 md:py-3 rounded-lg shadow hover:bg-orange-600">International</a>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="py-12 md:py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-2xl md:text-3xl font-bold text-center mb-8 md:mb-12">What Our Travelers Say</h2>
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
+        <div class="bg-gray-50 p-6 rounded-2xl shadow-md">
+          <p class="text-gray-700 italic">“Our trip to Dubai was unforgettable! The arrangements were flawless.”</p>
+          <h4 class="mt-4 font-bold text-[#007acc]">– Anjali, Hyderabad</h4>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-2xl shadow-md">
+          <p class="text-gray-700 italic">“Kerala backwaters were magical. Thanks to Signin Travel for a smooth journey!”</p>
+          <h4 class="mt-4 font-bold text-[#007acc]">– Ramesh, Tirupati</h4>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-2xl shadow-md">
+          <p class="text-gray-700 italic">“Paris was a dream come true! Best tour planning experience I’ve ever had.”</p>
+          <h4 class="mt-4 font-bold text-[#007acc]">– Priya, Bengaluru</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="py-12 md:py-16 bg-gray-100">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-2xl md:text-3xl font-bold text-center mb-8 md:mb-12">Travel Gallery</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+        <img src="B1.jpg" alt="Bali" class="rounded-lg shadow-md object-cover h-40 md:h-48 w-full">
+        <img src="d1.jpg" alt="Dubai" class="rounded-lg shadow-md object-cover h-40 md:h-48 w-full">
+        <img src="images/h1.jpg" alt="manasarovar class="rounded-lg shadow-md object-cover h-40 md:h-48 w-full">
+        <img src="images/aaraku.png" alt="aaraku" class="rounded-lg shadow-md object-cover h-40 md:h-48 w-full">
+        <img src="images/australia.png" alt="australia" class="rounded-lg shadow-md object-cover h-40 md:h-48 w-full">
+        <img src="images/egypt.jpg" alt="egypt" class="rounded-lg shadow-md object-cover h-40 md:h-48 w-full">
+        <img src="images/ooty.png" alt="ooty" class="rounded-lg shadow-md object-cover h-40 md:h-48 w-full">
+        <img src="images/kerala.png" alt="kerala" class="rounded-lg shadow-md object-cover h-40 md:h-48 w-full">
+      </div>
+    </div>
+  </section>
+
+ 
+<footer class="bg-gray-900 text-gray-200 mt-16">
+  <div class="max-w-7xl mx-auto px-6 py-12 grid gap-10 md:grid-cols-3">
+
+ 
+    <div>
+      <h3 class="text-xl font-semibold mb-4 text-[#f97316]">Our Websites</h3>
+      <ul class="space-y-2">
+        <li><a href="https://signin.in" target="_blank" class="hover:text-[#007acc]">signin.in</a></li>
+        <li><a href="https://signinrcm.com" target="_blank" class="hover:text-[#007acc]">signinrcm.com</a></li>
+        <li><a href="https://signingroup.in" target="_blank" class="hover:text-[#007acc]">signingroup.in</a></li>
+        <li><a href="https://vedhikexports.com" target="_blank" class="hover:text-[#007acc]">vedhikexports.com</a></li>
+      </ul>
+    </div>
+
+   
+    <div>
+      <h3 class="text-xl font-semibold mb-4 text-[#f97316]">Our Branches</h3>
+      <ul class="grid grid-cols-2 gap-2 text-sm">
+        <li>Tirupati</li>
+        <li>Visakhapatnam</li>
+        <li>Hyderabad</li>
+        <li>Dubai</li>
+        <li>Bengaluru</li>
+        <li>Rajahmundry</li>
+        <li>Bhimavaram</li>
+        <li>Tanuku</li>
+      </ul>
+    </div>
+
+   
+    <div>
+      <h3 class="text-xl font-semibold mb-4 text-[#f97316]">Connect With Us</h3>
+      
+     
+      <div class="flex space-x-4 mb-5">
+        <a href="#" target="_blank"><i class="fab fa-facebook text-2xl hover:text-blue-500"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-instagram text-2xl hover:text-pink-500"></i></a>
+        <a href="https://wa.me/918886660608" target="_blank"><i class="fab fa-whatsapp text-2xl hover:text-green-500"></i></a>
+      </div>
+
+      
+      <div class="flex items-start space-x-3 mb-3">
+        <i class="fas fa-map-marker-alt text-orange-500 mt-1"></i>
+        <p class="text-gray-300 text-sm leading-relaxed">
+          Signin Tours & Travels,Tirupati, Andhra Pradesh, India
+        </p>
+      </div>
+
+      
+      <div class="flex items-center space-x-3 mb-3">
+        <i class="fas fa-envelope text-orange-500"></i>
+        <a href="mailto:Contact@sign.in" class="text-gray-300 text-sm hover:text-white">
+          Contact@signin.in
+        </a>
+      </div>
+
+    
+      <div class="flex items-center space-x-3">
+        <i class="fas fa-phone-alt text-orange-500"></i>
+        <a href="tel:+918886660608" class="text-gray-300 text-sm hover:text-white">
+          +91 8886660608
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="bg-gray-800 py-4 text-center text-sm text-gray-400">
+    © <span id="year"></span> All Rights Reserved | Designed & Developed by 
+    <span class="text-[#f97316] font-semibold">Signin Tec</span>
+  </div>
+</footer>
+
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+
+ <a href="https://wa.me/918886660608" target="_blank"
+     class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600">
+    <i class="fab fa-whatsapp text-2xl"></i>
+  </a>
+ <script src="scripts.js"></script>
+</body>
+</html>
